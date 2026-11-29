@@ -1,13 +1,13 @@
 {
- "key": "e26e1bbc",
- "stars": 0,
+ "key": "135823b1",
+ "stars": 1,
  "contributions": 19,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
    "Kotlin",
-   382437
+   398703
   ],
   [
    "Rust",
@@ -130,21 +130,21 @@
  "pins": [],
  "all": [
   {
+   "name": "Solace",
+   "url": "https://github.com/archikqqq/Solace",
+   "text": "MD3E VPN client for Android",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "burmalGram",
    "url": "https://github.com/archikqqq/burmalGram",
    "text": "Custom Material Design Telegram client based on exteraGram.",
    "fork": true,
    "stars": 1,
    "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "Solace",
-   "url": "https://github.com/archikqqq/Solace",
-   "text": "MD3E VPN client for Android",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   },
   {
