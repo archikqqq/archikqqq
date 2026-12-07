@@ -1,13 +1,13 @@
 {
- "key": "ebacdcbc",
- "stars": 3,
- "contributions": 21,
- "repos": 8,
+ "key": "3d5d9c5c",
+ "stars": 2,
+ "contributions": 20,
+ "repos": 7,
  "followers": 0,
  "languages": [
   [
    "Java",
-   80747659
+   80747433
   ],
   [
    "C++",
@@ -19,7 +19,7 @@
   ],
   [
    "Kotlin",
-   2766238
+   2765895
   ],
   [
    "Python",
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -139,11 +143,20 @@
    "topics": []
   },
   {
+   "name": "Solace",
+   "url": "https://github.com/archikqqq/Solace",
+   "text": "MD3E VPN client for Android",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "TendiesLegacy",
    "url": "https://github.com/archikqqq/TendiesLegacy",
    "text": "Open-source jailbreak tweak for iOS 15.8.x (palera1n Rootful) to import and render Nugget (.tendies / .batter) and video wallpapers without PosterBoard.",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "Objective-C",
    "topics": [
     "ios15",
@@ -155,24 +168,6 @@
     "theos",
     "tweak"
    ]
-  },
-  {
-   "name": "Solace",
-   "url": "https://github.com/archikqqq/Solace",
-   "text": "MD3E VPN client for Android",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "burmalGram",
-   "url": "https://github.com/archikqqq/burmalGram",
-   "text": "Custom Material Design Telegram client based on exteraGram.",
-   "fork": true,
-   "stars": 1,
-   "language": "Java",
-   "topics": []
   },
   {
    "name": "CalcPlus",
