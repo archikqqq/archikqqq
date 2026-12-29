@@ -1,0 +1,213 @@
+{
+ "key": "9f0c7c71",
+ "stars": 3,
+ "contributions": 32,
+ "repos": 8,
+ "followers": 0,
+ "languages": [
+  [
+   "Kotlin",
+   629058
+  ],
+  [
+   "Rust",
+   455535
+  ],
+  [
+   "TypeScript",
+   322449
+  ],
+  [
+   "CSS",
+   152661
+  ],
+  [
+   "JavaScript",
+   58306
+  ],
+  [
+   "HTML",
+   41311
+  ],
+  [
+   "Python",
+   11033
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 2
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "SolacePC",
+   "url": "https://github.com/archikqqq/SolacePC",
+   "text": "Десктопный VPN-клиент с TUN, локальным прокси, подписками и Split Tunneling. Доступна сборка для Windows x64. Поддержка Linux запланирована.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Solace",
+   "url": "https://github.com/archikqqq/Solace",
+   "text": "MD3E VPN client for Android",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "CalcPlus",
+   "url": "https://github.com/archikqqq/CalcPlus",
+   "text": "A modern Android calculator with extended functionality, built with Material Design 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "archikqqq",
+   "url": "https://github.com/archikqqq/archikqqq",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "About-Me",
+   "url": "https://github.com/archikqqq/About-Me",
+   "text": "archik • UI/Concept дизайнер",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "GBO-POINT",
+   "url": "https://github.com/archikqqq/GBO-POINT",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "luna",
+   "url": "https://github.com/archikqqq/luna",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "PixelVT",
+   "url": "https://github.com/archikqqq/PixelVT",
+   "text": "Custom VirusTotal Material Design 3 client based on Google Gemini 4 and VirusTotal API.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
